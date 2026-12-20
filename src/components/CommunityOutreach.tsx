@@ -1,10 +1,9 @@
 "use client";
-import React, { useState } from 'react';
+import React from 'react';
 import Image from 'next/image';
-import { Heart, Handshake, Smartphone, ArrowRight, MapPin, Users, Calendar, Quote, CheckCircle2 } from 'lucide-react';
+import { Heart, Handshake, Smartphone, MapPin, Users, Calendar, Quote, CheckCircle2 } from 'lucide-react';
 
 const CommunityOutreach = () => {
-  const [activeChapter, setActiveChapter] = useState(0);
 
   const storyChapters = [
     {
@@ -90,18 +89,11 @@ const CommunityOutreach = () => {
               </div>
 
               {/* Masonry Photo Grid */}
-              <div
-                style={{
-                  columnCount: 3,
-                  columnGap: '1rem',
-                }}
-                className="masonry-grid"
-              >
+              <div className="columns-1 sm:columns-2 lg:columns-3 gap-4">
                 {chapter.images.map((imgNum, i) => (
                   <div
                     key={i}
-                    style={{ breakInside: 'avoid', marginBottom: '1rem' }}
-                    className="relative overflow-hidden rounded-sm bg-gray-100 group/img"
+                    className="relative overflow-hidden rounded-xl bg-gray-100 group/img break-inside-avoid mb-4"
                   >
                     <Image
                       src={`/Muthiga (${imgNum}).jpg`}
@@ -153,7 +145,7 @@ const CommunityOutreach = () => {
         <div className="max-w-4xl mx-auto bg-gray-50 p-10 md:p-16 border border-gray-100 rounded-sm">
             <div className="text-center mb-12">
                 <h3 className="text-4xl font-black tracking-tighter uppercase mb-4">Fuel the Next Visit</h3>
-                <p className="text-gray-600 italic">Our next outreach to Muthiga Hope Center is scheduled for March 2025. Be part of the story.</p>
+                <p className="text-gray-600 italic">Support our upcoming community outreach initiatives at Muthiga Hope Center and beyond. Be part of the story.</p>
             </div>
 
             <div className="bg-white p-8 rounded-xl shadow-sm border border-gray-200">

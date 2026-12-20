@@ -1,0 +1,95 @@
+export interface Graduand {
+  id: number;
+  name: string;
+  subtitle?: string;
+  image: string;
+}
+
+export const HALL_OF_FAME_2026 = {
+  eyebrow: "11th December 2026 • Kenyatta University",
+  title: "THE CONSENT_KE CLASS OF 2026 HALL OF FAME",
+  tagline: "Celebrating Excellence. Honouring Legacy.",
+  tribute: [
+    "Every milestone tells a story of determination, resilience, sacrifice, and growth. On 11th December 2026, The Consent_KE proudly celebrated the Class of 2026 — a remarkable group whose academic journey represents more than the attainment of degrees. It reflects the courage to dream, the discipline to persevere, and the commitment to achieve.",
+    "From the friendships built and memories shared to the challenges overcome, each graduand has contributed to the story of The Consent_KE.",
+    "As we celebrate this milestone, we honour not only their academic achievements but also the legacy they leave behind. May this accomplishment mark the beginning of even greater opportunities, leadership, and impact.",
+    "To the Class of 2026, CONGRATULATIONS! Your achievement is a greater legacy.",
+  ],
+  closingMotto: "Once Consent_KE, Always Consent_KE.",
+  closingHome: "The CONSENT_KE NI HOME.",
+};
+
+export const CLASS_OF_2026: Graduand[] = [
+  { id: 1, name: "Abel Zach", image: "/hall-of-fame-2026/Abel Zach.jpeg" },
+  { id: 2, name: "Albright Atieno", image: "/hall-of-fame-2026/Albright Atieno.jpeg" },
+  { id: 3, name: "Alex Wesonga", image: "/hall-of-fame-2026/Alex Wesonga.jpeg" },
+  { id: 4, name: "Alexander PK", image: "/hall-of-fame-2026/Alexander PK.jpeg" },
+  {
+    id: 5,
+    name: "Alice Warigia Mwangi",
+    subtitle: "Counseling Psychologist",
+    image: "/hall-of-fame-2026/Alice Warigia Mwangi. Counseling Psychologist.jpeg",
+  },
+  {
+    id: 6,
+    name: "Washington Omari",
+    subtitle: "BSc Energy Engineering",
+    image: "/hall-of-fame-2026/Bsc Energy Engineering Washington Omari.jpeg",
+  },
+  { id: 7, name: "Carol Stacy", image: "/hall-of-fame-2026/Carol Stacy.jpeg" },
+  { id: 8, name: "Carolyne Mboya", image: "/hall-of-fame-2026/Carolyne Mboya.jpeg" },
+  {
+    id: 9,
+    name: "Joshua Onsarigo",
+    subtitle: "CEO",
+    image: "/hall-of-fame-2026/CEO Joshua Onsarigo.jpeg",
+  },
+  { id: 10, name: "Clare Gathoga", image: "/hall-of-fame-2026/Clare Gathoga.jpeg" },
+  {
+    id: 11,
+    name: "Dorcus Gitau",
+    subtitle: "BA — First Class Honours",
+    image: "/hall-of-fame-2026/Dorcus Gitau BA First Class Honours.jpeg",
+  },
+  { id: 12, name: "Elkana Ngumbi", image: "/hall-of-fame-2026/Elkana Ngumbi.jpeg" },
+  { id: 13, name: "Emily Wangui", image: "/hall-of-fame-2026/Emily Wangui.jpeg" },
+  { id: 14, name: "Emmanuel Mungai", image: "/hall-of-fame-2026/Emmanuel Mungai.jpeg" },
+  { id: 15, name: "Emmanuel Wangila", image: "/hall-of-fame-2026/Emmanuel Wangila.jpeg" },
+  { id: 16, name: "Eng. Anthony Mosoito", image: "/hall-of-fame-2026/Eng, Anthony Mosoito.jpeg" },
+  { id: 17, name: "Engineer Vivian Kamau", image: "/hall-of-fame-2026/Engineer Vivian Kamau.jpeg" },
+  { id: 18, name: "Florence Achala Mwaila", image: "/hall-of-fame-2026/Florence Achala Mwaila.jpeg" },
+  { id: 19, name: "Florence Mwihaki", image: "/hall-of-fame-2026/Florence Mwihaki.jpeg" },
+  { id: 20, name: "Hassan Lewa", image: "/hall-of-fame-2026/Hassan Lewa.jpeg" },
+  { id: 21, name: "Isaac Omondi", image: "/hall-of-fame-2026/Isaac Omondi.jpeg" },
+  { id: 22, name: "Jane Awino Joseph", image: "/hall-of-fame-2026/Jane Awino Joseph.joeg.jpeg" },
+  { id: 23, name: "Job Omwenga", image: "/hall-of-fame-2026/Job Omwenga.jpeg" },
+  { id: 24, name: "Joy Wawira", image: "/hall-of-fame-2026/Joy Wawira.jpeg" },
+  { id: 25, name: "Kevin Marwa", image: "/hall-of-fame-2026/Kevin Marwa.jpeg" },
+  { id: 26, name: "Kimanta Ole Kipaas", image: "/hall-of-fame-2026/Kimanta Ole Kipaas.jpeg" },
+  { id: 27, name: "Kisia Brighton", image: "/hall-of-fame-2026/Kisia Brighton.jpeg" },
+  { id: 28, name: "Lucy Khasiro", image: "/hall-of-fame-2026/Lucy Khasiro.jpeg" },
+  { id: 29, name: "Lynn Mosinga", image: "/hall-of-fame-2026/Lynn Mosinga.jpeg" },
+  { id: 30, name: "Melody Mwongeli", image: "/hall-of-fame-2026/Melody Mwongeli.jpeg" },
+  {
+    id: 31,
+    name: "Michelle Owino",
+    subtitle: "Economics & Statistics",
+    image: "/hall-of-fame-2026/Michelle Owino Economics and Statistics.jpeg",
+  },
+  { id: 32, name: "Mutanyi Haji", image: "/hall-of-fame-2026/Mutanyi Haji.jpeg" },
+  { id: 33, name: "Nyakwaka Zadock", image: "/hall-of-fame-2026/Nyakwaka Zadock.jpeg" },
+  { id: 34, name: "Nzomo Murugi", image: "/hall-of-fame-2026/Nzomo Murugi.jpeg" },
+  { id: 35, name: "Otema Beryl", image: "/hall-of-fame-2026/Otema _Beryl.jpeg" },
+  { id: 36, name: "Patriciah Alex", image: "/hall-of-fame-2026/Patriciah Alex.jpeg" },
+  { id: 37, name: "Peter Oese", image: "/hall-of-fame-2026/Peter Oese.jpeg" },
+  { id: 38, name: "Presenter Wanyama", image: "/hall-of-fame-2026/Presenter Wanyama.jpeg" },
+  { id: 39, name: "Rhodahann Booth", image: "/hall-of-fame-2026/Rhodahann Booth.jpeg" },
+  { id: 40, name: "Rishin Kepha", image: "/hall-of-fame-2026/Rishin Kepha.jpeg" },
+  { id: 41, name: "Sandra Imelda", image: "/hall-of-fame-2026/Sandra_Imelda (1).jpeg" },
+  { id: 42, name: "Seeyian", image: "/hall-of-fame-2026/Seeyian.jpeg" },
+  { id: 43, name: "Shitanda Okello", image: "/hall-of-fame-2026/Shitanda Okello.jpeg" },
+  { id: 44, name: "That Guy Johhny", image: "/hall-of-fame-2026/That Guy Johhny.jpeg" },
+  { id: 45, name: "Tr. Jane Ashioya", image: "/hall-of-fame-2026/Tr Jane Ashioya.jpeg" },
+  { id: 46, name: "Victor Mumo", image: "/hall-of-fame-2026/Victor Mumo.jpeg" },
+  { id: 47, name: "Yamat Naserian", image: "/hall-of-fame-2026/Yamat Naserian.jpeg" },
+];

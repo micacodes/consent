@@ -1,7 +1,9 @@
 'use client';
 
 import Image from 'next/image';
-import { Mountain, Map, Users, Wind, Sun, Footprints, Heart } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, Mountain, Map, Users, Wind, Sun, Footprints, Heart } from 'lucide-react';
+import { SITE_CONFIG } from '@/lib/data';
 
 const HIKE_PHOTOS = [
   { src: '/IMG_2446.jpg', caption: 'The ascent begins' },
@@ -136,9 +138,13 @@ const Hiking = () => {
               </ul>
             </div>
 
-            <button className="w-full bg-brand-green text-white px-8 py-4 rounded-xl font-bold hover:opacity-90 transition shadow-lg active:scale-95">
-              Join Next Hike
-            </button>
+            <Link
+              href={SITE_CONFIG.whatsappLink}
+              target="_blank"
+              className="w-full inline-flex items-center justify-center gap-2.5 bg-brand-green text-white px-8 py-4 rounded-xl font-bold hover:opacity-90 transition shadow-lg active:scale-95"
+            >
+              Join Next Hike <ArrowRight size={18} />
+            </Link>
           </div>
 
         </div>
